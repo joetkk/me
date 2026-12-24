@@ -1,0 +1,12 @@
+{
+  "name": "teambingo-mail-test",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-24",
+  "workers_dev": true,
+  "preview_urls": false,
+  "keep_vars": true,
+  "vars": {
+    "MODE": "test",
+    "TEST_RECIPIENT": "delivered@resend.dev"
+  }
+}
