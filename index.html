@@ -195,6 +195,11 @@
         }
         .store-link:hover { border-color: #afc8ec; background: #f8fbff; }
         .store-link svg { width: 17px; height: 17px; }
+        .digital-product-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 17px; }
+        .digital-product-card { padding: 26px; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; box-shadow: 0 5px 16px rgba(27, 52, 86, .035); }
+        .digital-product-card h3 { margin: 0 0 19px; font-size: 20px; font-weight: 800; letter-spacing: -.035em; }
+        .digital-product-card a { display: inline-flex; align-items: center; gap: 8px; color: var(--blue); font-size: 13px; font-weight: 700; text-decoration: none; }
+        .digital-product-card a:hover { text-decoration: underline; }
         .project-visual { position: relative; display: grid; min-height: 320px; place-items: center; overflow: hidden; background: linear-gradient(145deg, #eaf3ff, #d7edff 55%, #c9f5f0); }
         .project-visual::before, .project-visual::after { position: absolute; width: 255px; height: 255px; border: 1px solid rgba(23, 104, 229, .14); border-radius: 50%; content: ""; }
         .project-visual::after { width: 340px; height: 340px; }
@@ -282,6 +287,7 @@
             .project-card { grid-template-columns: 1fr; }
             .project-copy { padding: 29px; }
             .project-visual { min-height: 285px; }
+            .digital-product-grid { grid-template-columns: 1fr; }
             .contact-inner { align-items: flex-start; flex-direction: column; }
             .contact-layout { grid-template-columns: 1fr; }
             .footer-top { grid-template-columns: 1fr; gap: 28px; }
@@ -322,6 +328,7 @@
                 <a href="#services">Services</a>
                 <a href="#solutions">Solutions</a>
                 <a href="#project">Project</a>
+                <a href="#digital-products">Products</a>
                 <a href="#contact">Contact</a>
                 <a class="nav-cta" href="mailto:joetkk@outlook.my">Let’s talk <span aria-hidden="true">↗</span></a>
             </nav>
@@ -502,6 +509,25 @@
             </div>
         </section>
 
+        <section class="section section-muted" id="digital-products" aria-labelledby="digital-products-title">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow">Digital products</span>
+                    <h2 id="digital-products-title">Explore our web apps</h2>
+                </div>
+                <div class="digital-product-grid">
+                    <article class="digital-product-card">
+                        <h3>Team Bingo</h3>
+                        <a href="https://wehost.com.my/team-bingo">Open Team Bingo <span aria-hidden="true">↗</span></a>
+                    </article>
+                    <article class="digital-product-card">
+                        <h3>Photo Lucky Draw</h3>
+                        <a href="https://wehost.com.my/photo-lucky-draw">Open Photo Lucky Draw <span aria-hidden="true">↗</span></a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
         <section class="contact-band" aria-labelledby="contact-band-title">
             <div class="container contact-inner">
                 <div class="contact-copy">
@@ -571,6 +597,7 @@
                         <a href="#services">Services</a>
                         <a href="#solutions">Solutions</a>
                         <a href="#project">myClocking project</a>
+                        <a href="#digital-products">Digital products</a>
                         <a href="#contact">Contact &amp; location</a>
                         <a href="mailto:joetkk@outlook.my">Email WeHost</a>
                     </div>
