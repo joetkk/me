@@ -3,168 +3,104 @@
     width: 100%;
     max-width: none;
     margin: 0;
-    padding: 68px 0 24px;
-    border-top: 1px solid #27272a;
-    color: #a1a1aa;
-    background: #09090b;
+    padding: 38px 0 20px;
+    color: #c2cede;
+    background: #10223c;
 }
 
 .wehost-footer-inner {
-    width: min(1200px, calc(100% - 48px));
+    width: min(1160px, calc(100% - 48px));
     margin: 0 auto;
 }
 
-.wehost-footer-grid {
+.wehost-footer-top {
     display: grid;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
-    gap: 36px;
-}
-
-.wehost-footer-brand-block {
-    grid-column: span 2;
+    grid-template-columns: 1.3fr .7fr;
+    gap: 40px;
+    padding-bottom: 31px;
 }
 
 .wehost-footer-brand {
     display: inline-flex;
     align-items: center;
-    gap: 14px;
-    color: #fafafa;
+    gap: 12px;
+    color: #fff;
     text-decoration: none;
 }
 
 .wehost-footer-brand img {
     display: block;
-    width: 70px;
-    height: 54px;
-    padding: 3px;
-    border-radius: 8px;
+    width: 48px;
+    height: 48px;
+    border-radius: 9px;
     background: #fff;
     object-fit: contain;
 }
 
-.wehost-footer-brand-copy {
+.wehost-footer-brand span {
     display: grid;
-    gap: 4px;
     line-height: 1.2;
 }
 
-.wehost-footer-brand-copy strong {
+.wehost-footer-brand strong {
     font-size: 15px;
-    font-weight: 750;
-    letter-spacing: -.02em;
+    font-weight: 800;
 }
 
-.wehost-footer-brand-copy small {
-    color: #a1a1aa;
-    font-size: 11px;
-}
-
-.wehost-footer-description {
-    max-width: 42ch;
-    margin: 20px 0 0;
-    color: #a1a1aa;
-    font-size: 14px;
-    line-height: 1.7;
-}
-
-.wehost-footer-location {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    margin: 22px 0 0;
-    padding: 7px 10px;
-    border: 1px solid #27272a;
-    border-radius: 999px;
-    color: #d4d4d8;
-    font-size: 12px;
-}
-
-.wehost-footer-location svg {
-    width: 14px;
-    height: 14px;
-    color: #a1a1aa;
-}
-
-.wehost-footer-nav {
-    display: block;
-}
-
-.wehost-footer-nav h2 {
-    margin: 3px 0 18px;
-    color: #fafafa;
-    font-size: 12px;
-    font-weight: 650;
-    letter-spacing: .08em;
+.wehost-footer-brand small {
+    margin-top: 4px;
+    color: #aebbd0;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: .13em;
     text-transform: uppercase;
 }
 
-.wehost-footer-nav ul {
-    display: grid;
-    gap: 12px;
-    margin: 0;
-    padding: 0;
-    list-style: none;
+.wehost-footer-description {
+    max-width: 410px;
+    margin: 16px 0 0;
+    color: #aebbd0;
+    font-size: 13px;
 }
 
-.wehost-footer-nav a {
-    color: #a1a1aa;
-    font-size: 14px;
-    line-height: 1.5;
-    text-decoration: none;
-    transition: color .2s ease;
-}
-
-.wehost-footer-nav a:hover,
-.wehost-footer-nav a:focus-visible {
+.wehost-footer-nav h2 {
+    margin: 5px 0 13px;
     color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .1em;
+    text-transform: uppercase;
 }
 
-.wehost-footer a:focus-visible {
-    outline: 2px solid #fafafa;
-    outline-offset: 4px;
-    border-radius: 2px;
+.wehost-footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 20px;
+}
+
+.wehost-footer-links a {
+    color: #c2cede;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.wehost-footer-links a:hover {
+    color: #fff;
+    text-decoration: underline;
 }
 
 .wehost-footer-bottom {
     display: flex;
-    align-items: center;
     justify-content: space-between;
-    gap: 20px;
-    margin-top: 52px;
-    padding-top: 20px;
-    border-top: 1px solid #27272a;
-    color: #a1a1aa;
-    font-size: 12px;
+    gap: 16px;
+    padding-top: 17px;
+    border-top: 1px solid rgba(255, 255, 255, .13);
+    color: #99a9c0;
+    font-size: 11px;
 }
 
 .wehost-footer-bottom p {
     margin: 0;
-}
-
-.wehost-footer-socials {
-    display: flex;
-    align-items: center;
-    gap: 16px;
-}
-
-.wehost-footer-socials a {
-    display: inline-flex;
-    width: 28px;
-    height: 28px;
-    align-items: center;
-    justify-content: center;
-    color: #a1a1aa;
-    transition: color .2s ease;
-}
-
-.wehost-footer-socials a:hover,
-.wehost-footer-socials a:focus-visible {
-    color: #fff;
-}
-
-.wehost-footer-socials svg {
-    width: 18px;
-    height: 18px;
 }
 
 .team-logo {
@@ -174,45 +110,19 @@
     object-fit: contain;
 }
 
-@media (max-width: 900px) {
-    .wehost-footer-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 36px 28px;
-    }
-
-    .wehost-footer-brand-block {
-        grid-column: span 2;
-    }
-}
-
-@media (max-width: 560px) {
-    .wehost-footer {
-        padding-top: 48px;
-    }
-
-    .wehost-footer-inner {
-        width: calc(100% - 36px);
-    }
-
-    .wehost-footer-grid {
+@media (max-width: 700px) {
+    .wehost-footer-top {
         grid-template-columns: 1fr;
-        gap: 30px;
-    }
-
-    .wehost-footer-brand-block {
-        grid-column: auto;
+        gap: 28px;
     }
 
     .wehost-footer-bottom {
-        align-items: flex-start;
         flex-direction: column;
-        margin-top: 36px;
     }
 }
 
-@media (prefers-reduced-motion: reduce) {
-    .wehost-footer-nav a,
-    .wehost-footer-socials a {
-        transition: none;
+@media (max-width: 460px) {
+    .wehost-footer-inner {
+        width: calc(100% - 30px);
     }
 }
