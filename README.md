@@ -25,6 +25,8 @@ Your portfolio will be available at `https://joetkk.github.io/me/`
 - Add images or other assets as needed
 - git add -A && git commit -m "Update portfolio"
 - git push origin main
+- git fetch origin main
+  
 ## Restart Webserver
 git -C /workspaces/me status --short --branch && git -C /workspaces/me remote -v
 
