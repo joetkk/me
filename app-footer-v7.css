@@ -10,9 +10,9 @@ body > main {
 
 .wehost-footer {
     display: block;
-    width: 100vw;
+    width: 100%;
     max-width: none;
-    margin: 0 calc(50% - 50vw);
+    margin: 0;
     padding: 38px 0 20px;
     color: #c2cede;
     background: #10223c;
