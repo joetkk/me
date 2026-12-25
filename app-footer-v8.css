@@ -5,10 +5,6 @@ body {
     flex-direction: column;
 }
 
-body > main {
-    flex: 1 0 auto;
-}
-
 .wehost-footer {
     display: block;
     width: 100%;
