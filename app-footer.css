@@ -1,0 +1,128 @@
+.wehost-footer {
+    display: block;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 38px 0 20px;
+    color: #c2cede;
+    background: #10223c;
+}
+
+.wehost-footer-inner {
+    width: min(1160px, calc(100% - 48px));
+    margin: 0 auto;
+}
+
+.wehost-footer-top {
+    display: grid;
+    grid-template-columns: 1.3fr .7fr;
+    gap: 40px;
+    padding-bottom: 31px;
+}
+
+.wehost-footer-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    color: #fff;
+    text-decoration: none;
+}
+
+.wehost-footer-brand img {
+    display: block;
+    width: 48px;
+    height: 48px;
+    border-radius: 9px;
+    background: #fff;
+    object-fit: contain;
+}
+
+.wehost-footer-brand span {
+    display: grid;
+    line-height: 1.2;
+}
+
+.wehost-footer-brand strong {
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.wehost-footer-brand small {
+    margin-top: 4px;
+    color: #aebbd0;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: .13em;
+    text-transform: uppercase;
+}
+
+.wehost-footer-description {
+    max-width: 410px;
+    margin: 16px 0 0;
+    color: #aebbd0;
+    font-size: 13px;
+}
+
+.wehost-footer-nav h2 {
+    margin: 5px 0 13px;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+}
+
+.wehost-footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 20px;
+}
+
+.wehost-footer-links a {
+    color: #c2cede;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.wehost-footer-links a:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.wehost-footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding-top: 17px;
+    border-top: 1px solid rgba(255, 255, 255, .13);
+    color: #99a9c0;
+    font-size: 11px;
+}
+
+.wehost-footer-bottom p {
+    margin: 0;
+}
+
+.team-logo {
+    display: block;
+    width: 54px;
+    height: 44px;
+    object-fit: contain;
+}
+
+@media (max-width: 700px) {
+    .wehost-footer-top {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .wehost-footer-bottom {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 460px) {
+    .wehost-footer-inner {
+        width: calc(100% - 30px);
+    }
+}
