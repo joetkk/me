@@ -63,6 +63,10 @@
     font-size: 13px;
 }
 
+.wehost-footer-nav {
+    display: block;
+}
+
 .wehost-footer-nav h2 {
     margin: 5px 0 13px;
     color: #fff;
